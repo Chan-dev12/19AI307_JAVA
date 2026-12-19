@@ -20,8 +20,8 @@ To create a class named 'Student' with String variable 'name' and String variabl
  ```
 /*
 Program to implement a class & objects using Java
-Developed by: SHRI LEKSHMAN RIKHESH R
-RegisterNumber: 212224060249
+Developed by: CHANTHRU V
+RegisterNumber: 212224240027
 */
 ```
 
